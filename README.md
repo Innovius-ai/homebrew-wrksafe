@@ -3,6 +3,8 @@
 Install the universal WrkSafe app and CLI on macOS 15 or later.
 
 ```sh
+brew tap innovius-ai/wrksafe
+brew trust --cask innovius-ai/wrksafe/wrksafe
 brew install --cask innovius-ai/wrksafe/wrksafe
 ```
 

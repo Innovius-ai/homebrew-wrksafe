@@ -1,6 +1,6 @@
 cask "wrksafe" do
-  version "4.2.8"
-  sha256 "a9c9913468577f9a90b8f0c1a2a247729ffc602637aa673544c9e4dce784dcb6"
+  version "4.2.9"
+  sha256 "f6bbb15e354fba737f6232deacff5e0c2712df24753988eec3dbf40e55f600d8"
 
   url "https://github.com/Innovius-ai/wrksafe-releases/releases/download/v#{version}-mac/WrkSafe-#{version}-mac-universal.zip"
   name "WrkSafe"
